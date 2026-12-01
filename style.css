@@ -41,3 +41,15 @@ li .e svg{display:block}.pop .e svg{display:inline-block}
 .leaflet-tile-pane{filter:grayscale(.85) sepia(.25) brightness(1.05) contrast(.95)}
 .legend .vis{display:inline-block;width:12px;height:12px;background:#e0a43c;opacity:.7;border-radius:2px;margin-right:6px;vertical-align:-1px}
 .pop .ph{max-height:170px;object-position:center 30%}
+
+.gal{position:relative;margin-bottom:8px}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:4px}
+.strip::-webkit-scrollbar{display:none}
+.strip .ph{flex:0 0 100%;scroll-snap-align:center;margin-bottom:0;width:100%;max-height:150px;object-fit:cover;border-radius:4px;border:4px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.gb{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--rose);font-size:22px;line-height:28px;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,.3);padding:0}
+.gl{left:8px}.gr{right:8px}
+.cnt{position:absolute;right:10px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:.72rem;padding:1px 7px;border-radius:10px}
+.sig{font-family:Caveat,cursive;font-size:1.35rem;color:var(--rose);margin-top:6px}
+.ship{width:30px;height:30px;border-radius:50%;background:#3f7f95;border:3px solid #fff;display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.45)}.ship svg{display:block}
+#replay{font-family:Nunito,sans-serif;border:1.5px solid #a9cbd6;background:#fff;color:var(--sea);border-radius:14px;padding:2px 12px;cursor:pointer;font-size:.85rem}
+#replay:hover{background:#eef6f9}
