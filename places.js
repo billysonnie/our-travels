@@ -119,5 +119,16 @@ window.PLACES = [
   "note": "Last port before home. Blue water, a small tender boat and a quiet beach.",
   "emoji": "🐠",
   "photo": "photos/cayman.jpg"
+ },
+ {
+  "id": "petersburg",
+  "name": "Petersburg, VA",
+  "lat": 37.2279,
+  "lng": -77.4019,
+  "type": "trip",
+  "when": "May 2024 and Jan 2025",
+  "note": "Where Nelsa is. We stop in on our drives down I-95, and it is always family, the couch and the porch dog.",
+  "emoji": "🐶",
+  "photo": "photos/petersburg.jpg"
  }
 ];
