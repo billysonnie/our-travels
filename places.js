@@ -7,7 +7,7 @@ window.PLACES = [
   "type": "home",
   "when": "Home",
   "note": "Where we come home to. Independence Hall and the rest of the city are right here.",
-  "emoji": "🏡",
+  "emoji": "\ud83c\udfe1",
   "photo": "photos/phl.jpg"
  },
  {
@@ -17,8 +17,8 @@ window.PLACES = [
   "lng": -75.061,
   "type": "special",
   "when": "Jun 28, 2025",
-  "note": "June 28, 2025. The brick mansion, the garden, and the day we became husband and wife.",
-  "emoji": "💍",
+  "note": "June 28, 2025. The brick mansion, the garden, and the day we became husband and wife. Thank you for being part of our story. Love, Bill & Dunia",
+  "emoji": "\ud83d\udc8d",
   "photo": "photos/cairnwood.jpg"
  },
  {
@@ -29,7 +29,7 @@ window.PLACES = [
   "type": "trip",
   "when": "Apr 2025",
   "note": "April 2025. A weekend on the boardwalk with the ocean right outside the window, and the Ferris wheel lit up at night.",
-  "emoji": "🎡",
+  "emoji": "\ud83c\udfa1",
   "photo": "photos/ac.jpg"
  },
  {
@@ -40,7 +40,7 @@ window.PLACES = [
   "type": "trip",
   "when": "Apr 2024 and Nov 2026",
   "note": "Where the cruise started and ended. We also took an airboat out to the Everglades and met a few alligators.",
-  "emoji": "⚓",
+  "emoji": "\u2693",
   "photo": "photos/fll.jpg"
  },
  {
@@ -49,9 +49,9 @@ window.PLACES = [
   "lat": 29.2108,
   "lng": -81.0228,
   "type": "trip",
-  "when": "Jan 24, 2025 · road trip",
+  "when": "Jan 24, 2025 \u00b7 road trip",
   "note": "January 2025. We drove the whole coast, from Philly down I-95 to Florida, and woke up to sunrise over the water from our balcony.",
-  "emoji": "🏖️",
+  "emoji": "\ud83c\udfd6\ufe0f",
   "photo": "photos/daytona.jpg"
  },
  {
@@ -62,7 +62,7 @@ window.PLACES = [
   "type": "trip",
   "when": "Jun 23-30, 2026",
   "note": "June 2026. A week in Colombia with Dunia's family, mountains, buses and a lot of selfies.",
-  "emoji": "🌄",
+  "emoji": "\ud83c\udf04",
   "photo": "photos/bucaramanga.jpg"
  },
  {
@@ -73,7 +73,7 @@ window.PLACES = [
   "type": "cruise",
   "when": "Nov 2026",
   "note": "First stop on the cruise. We found the I love Aruba sign, then spent the day in the sun and the wind.",
-  "emoji": "🌴",
+  "emoji": "\ud83c\udf34",
   "photo": "photos/aruba.jpg"
  },
  {
@@ -84,29 +84,29 @@ window.PLACES = [
   "type": "cruise",
   "when": "Nov 16, 2026",
   "note": "November 2026. Walked the old city and the stone walls of the fortress above the harbor.",
-  "emoji": "🏰",
+  "emoji": "\ud83c\udff0",
   "photo": "photos/cartagena.jpg"
  },
  {
   "id": "colon",
-  "name": "Colón, Panama",
+  "name": "Col\u00f3n, Panama",
   "lat": 9.3592,
   "lng": -79.9001,
   "type": "cruise",
   "when": "Nov 2026",
   "note": "We watched the ship go through the Panama Canal locks from the deck.",
-  "emoji": "🚢",
+  "emoji": "\ud83d\udea2",
   "photo": "photos/colon.jpg"
  },
  {
   "id": "limon",
-  "name": "Puerto Limón, Costa Rica",
+  "name": "Puerto Lim\u00f3n, Costa Rica",
   "lat": 9.9907,
   "lng": -83.036,
   "type": "cruise",
   "when": "Nov 18, 2026",
   "note": "Costa Rica's Veragua Rainforest: snakes, butterflies and sloths, with a blue morpho who sat still for the camera.",
-  "emoji": "🦜",
+  "emoji": "\ud83e\udd9c",
   "photo": "photos/limon.jpg"
  },
  {
@@ -117,7 +117,7 @@ window.PLACES = [
   "type": "cruise",
   "when": "Nov 20, 2026",
   "note": "Last port before home. Blue water, a small tender boat and a quiet beach.",
-  "emoji": "🐠",
+  "emoji": "\ud83d\udc20",
   "photo": "photos/cayman.jpg"
  },
  {
@@ -128,7 +128,7 @@ window.PLACES = [
   "type": "trip",
   "when": "May 2024 and Jan 2025",
   "note": "Where Dunia's aunt Nelsa is. The first time we visited we stayed a few days, and two dogs kept us company. Now we stop in on our drives down I-95.",
-  "emoji": "🐶",
+  "emoji": "\ud83d\udc36",
   "photo": "photos/petersburg.jpg"
  }
 ];
