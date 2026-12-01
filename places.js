@@ -6,8 +6,9 @@ window.PLACES = [
   "lng": -75.1652,
   "type": "home",
   "when": "Home",
-  "note": "Home sweet home.",
-  "emoji": "🏡"
+  "note": "Where we come home to. Independence Hall and the rest of the city are right here.",
+  "emoji": "🏡",
+  "photo": "photos/phl.jpg"
  },
  {
   "id": "cairnwood",
@@ -16,8 +17,9 @@ window.PLACES = [
   "lng": -75.061,
   "type": "special",
   "when": "Jun 28, 2025",
-  "note": "The day we got married.",
-  "emoji": "💍"
+  "note": "June 28, 2025. The brick mansion, the garden, and the day we became husband and wife.",
+  "emoji": "💍",
+  "photo": "photos/cairnwood.jpg"
  },
  {
   "id": "ac",
@@ -26,8 +28,9 @@ window.PLACES = [
   "lng": -74.4229,
   "type": "trip",
   "when": "Apr 2025",
-  "note": "Boardwalk and bright lights.",
-  "emoji": "🎡"
+  "note": "April 2025. A weekend on the boardwalk with the ocean right outside the window, and the Ferris wheel lit up at night.",
+  "emoji": "🎡",
+  "photo": "photos/ac.jpg"
  },
  {
   "id": "fll",
@@ -36,8 +39,9 @@ window.PLACES = [
   "lng": -80.1373,
   "type": "trip",
   "when": "Apr 2024 and Nov 2026",
-  "note": "Where the cruise began and ended, plus an airboat ride in the Everglades.",
-  "emoji": "⚓"
+  "note": "Where the cruise started and ended. We also took an airboat out to the Everglades and met a few alligators.",
+  "emoji": "⚓",
+  "photo": "photos/fll.jpg"
  },
  {
   "id": "daytona",
@@ -46,8 +50,9 @@ window.PLACES = [
   "lng": -81.0228,
   "type": "trip",
   "when": "Jan 24, 2025 · road trip",
-  "note": "Windows down, all the way down the coast.",
-  "emoji": "🏖️"
+  "note": "January 2025. We drove the whole coast, from Philly down I-95 to Florida, and woke up to sunrise over the water from our balcony.",
+  "emoji": "🏖️",
+  "photo": "photos/daytona.jpg"
  },
  {
   "id": "bucaramanga",
@@ -56,8 +61,9 @@ window.PLACES = [
   "lng": -73.1227,
   "type": "trip",
   "when": "Jun 23-30, 2026",
-  "note": "A week in Colombia, together.",
-  "emoji": "🌄"
+  "note": "June 2026. A week in Colombia with Dunia's family, mountains, buses and a lot of selfies.",
+  "emoji": "🌄",
+  "photo": "photos/bucaramanga.jpg"
  },
  {
   "id": "aruba",
@@ -66,8 +72,9 @@ window.PLACES = [
   "lng": -70.027,
   "type": "cruise",
   "when": "Nov 2026",
-  "note": "Sun, sea and a very good breeze.",
-  "emoji": "🌴"
+  "note": "First stop on the cruise. We found the I love Aruba sign, then spent the day in the sun and the wind.",
+  "emoji": "🌴",
+  "photo": "photos/aruba.jpg"
  },
  {
   "id": "cartagena",
@@ -76,8 +83,9 @@ window.PLACES = [
   "lng": -75.4794,
   "type": "cruise",
   "when": "Nov 16, 2026",
-  "note": "Old City walls and colorful streets.",
-  "emoji": "🏰"
+  "note": "November 2026. Walked the old city and the stone walls of the fortress above the harbor.",
+  "emoji": "🏰",
+  "photo": "photos/cartagena.jpg"
  },
  {
   "id": "colon",
@@ -86,8 +94,9 @@ window.PLACES = [
   "lng": -79.9001,
   "type": "cruise",
   "when": "Nov 2026",
-  "note": "Through the Panama Canal.",
-  "emoji": "🚢"
+  "note": "We watched the ship go through the Panama Canal locks from the deck.",
+  "emoji": "🚢",
+  "photo": "photos/colon.jpg"
  },
  {
   "id": "limon",
@@ -96,8 +105,9 @@ window.PLACES = [
   "lng": -83.036,
   "type": "cruise",
   "when": "Nov 18, 2026",
-  "note": "Rainforest, canals and parrots.",
-  "emoji": "🦜"
+  "note": "Costa Rica's Veragua Rainforest: snakes, butterflies and sloths, with a blue morpho who sat still for the camera.",
+  "emoji": "🦜",
+  "photo": "photos/limon.jpg"
  },
  {
   "id": "cayman",
@@ -106,7 +116,8 @@ window.PLACES = [
   "lng": -81.3674,
   "type": "cruise",
   "when": "Nov 20, 2026",
-  "note": "Tender boats and turquoise water.",
-  "emoji": "🐠"
+  "note": "Last port before home. Blue water, a small tender boat and a quiet beach.",
+  "emoji": "🐠",
+  "photo": "photos/cayman.jpg"
  }
 ];
