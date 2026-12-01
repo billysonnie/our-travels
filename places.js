@@ -127,7 +127,7 @@ window.PLACES = [
   "lng": -77.4019,
   "type": "trip",
   "when": "May 2024 and Jan 2025",
-  "note": "Where Nelsa is. We stop in on our drives down I-95, and it is always family, the couch and the porch dog.",
+  "note": "Where Dunia's aunt Nelsa is. The first time we visited we stayed a few days, and two dogs kept us company. Now we stop in on our drives down I-95.",
   "emoji": "🐶",
   "photo": "photos/petersburg.jpg"
  }
