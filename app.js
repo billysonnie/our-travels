@@ -17,7 +17,7 @@ var ICON={
   });
   function ll(id){var p=P.filter(function(x){return x.id===id})[0];return [p.lat,p.lng];}
   L.polyline(['fll','aruba','cartagena','colon','limon','cayman','fll'].map(ll),{color:'#3f7f95',weight:3,dashArray:'2 9',lineCap:'round',opacity:.9}).addTo(map);
-  L.polyline([[39.9526,-75.1652],[39.7391,-75.5398],[39.2904,-76.6122],[37.5407,-77.436],[35.0527,-78.8784],[34.1954,-79.7626],[32.0809,-81.0912],[30.3322,-81.6557],[29.2108,-81.0228]],{color:'#c8566b',weight:3,dashArray:'2 9',lineCap:'round',opacity:.8}).addTo(map);
+  L.polyline([[39.9526,-75.1652],[39.7391,-75.5398],[39.2904,-76.6122],[37.5407,-77.436],[37.2279,-77.4019],[35.0527,-78.8784],[34.1954,-79.7626],[32.0809,-81.0912],[30.3322,-81.6557],[29.2108,-81.0228]],{color:'#c8566b',weight:3,dashArray:'2 9',lineCap:'round',opacity:.8}).addTo(map);
   map.fitBounds(bounds,{padding:[40,40]});
   document.getElementById('n-places').textContent=P.length;
   document.getElementById('n-countries').textContent=6;
